@@ -53,7 +53,9 @@ kubectl get pods -n <namespace> -o wide
 
 Replace `<namespace>` with the namespace used in this lab. The exported notes did not include a text-based terminal output for this lab.
 
-## Screenshot Notes\n\nNo images are included in this repository. Add your own screenshots here later if needed.\n\n## Key Takeaways
+## Screenshot
+
+![First Kubernetes Pod](../../images/09-multicontainer-pod-02.png)
 
 A multi-container Pod runs multiple containers that share the Pod's network and storage context. This lab defines frontend and observer containers.
 

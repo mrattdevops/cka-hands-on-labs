@@ -51,7 +51,9 @@ NAME   READY   STATUS    RESTARTS   AGE
 web    1/1     Running   0          3m39s
 ```
 
-## Screenshot Notes\n\nNo images are included in this repository. Add your own screenshots here later if needed.\n\n## Key Takeaways
+## Screenshot
+
+![First Kubernetes Pod](../../images/07-pod-labels-02.png)
 
 Labels are used to organize and select Kubernetes objects. Annotations store additional non-identifying metadata. The exported source contained two `labels` keys; this manifest combines their entries into one valid YAML mapping.
 

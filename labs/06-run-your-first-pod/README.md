@@ -29,7 +29,9 @@ NAME   READY   STATUS    RESTARTS   AGE
 web    1/1     Running   0          45s
 ```
 
-## Screenshot Notes\n\nNo images are included in this repository. Add your own screenshots here later if needed.\n\n## Key Takeaways
+## Screenshot
+
+![First Kubernetes Pod](../../images/06-first-pod-02.png)
 
 kubectl run can quickly create a Pod from the command line. The source notes show the Pod running in the pod-lab namespace.
 

@@ -59,7 +59,9 @@ kubectl get pods -n <namespace> -o wide
 
 Replace `<namespace>` with the namespace used in this lab. The exported notes did not include a text-based terminal output for this lab.
 
-## Screenshot Notes\n\nNo images are included in this repository. Add your own screenshots here later if needed.\n\n## Key Takeaways
+## Screenshot
+
+![First Kubernetes Pod](../../images/08-taints-tolerations-02.png)
 
 A NoSchedule taint prevents Pods without a matching toleration from being scheduled onto the tainted node. The Pod also uses nodeSelector to target the frontend pool.
 

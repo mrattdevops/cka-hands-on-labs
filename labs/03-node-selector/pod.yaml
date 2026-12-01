@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: web
+  name: web
+  namespace: node-selector-lab
+spec:
+  nodeSelector:
+    training.example.com/pool: frontend
+  containers:
+  - image: ghcr.io/iximiuz/labs/nginx:alpine
+    name: web
+    resources: {}
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always

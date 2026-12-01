@@ -55,7 +55,7 @@ Replace `<namespace>` with the namespace used in this lab. The exported notes di
 
 ## Screenshot
 
-![First Kubernetes Pod](../../images/09-multicontainer-pod-02.png)
+![First Kubernetes Pod](../../images/09-multi-container-pod-02.png)
 
 A multi-container Pod runs multiple containers that share the Pod's network and storage context. This lab defines frontend and observer containers.
 
